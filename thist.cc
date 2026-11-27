@@ -234,7 +234,8 @@ void write_sqmat_extra(const string &ofile,vector<vector<int> > &hist,
 	//
 	for (int i=0; i<nbin; i++) {
 		for (int j=0; j<nbin; j++) {
-			fprintf(outp," %i",hist[j][i]);
+//			fprintf(outp," %i",hist[j][i]);
+			fprintf(outp," %i",hist[i][j]);
 		}
 		fprintf(outp,"\n");
 	}
